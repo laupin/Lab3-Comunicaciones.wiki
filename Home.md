@@ -47,7 +47,6 @@ Figura 3.
 
 > > - FTP: Transmission Control Protocol. Es parecido al servidor web solo que este resuelve peticiones mediante el protocolo FTP O Protocolo de transferencia de archivos) en lugar del HTTP. El servidor FTP sirve para guardar archivos, imágenes e información importante y valiosa.
 Para conectar con uno de ellos es necesario un programa especial, generalmente denominados como “cliente ftp” aunque también se puede acceder a ellos con el navegador. En lugar de escribir la url que comienza por “http” hay que escribir la que comienza por “ftp”.
-
 Este tipo de servidores de archivos son utilizados para subir y descargar datos a mayor velocidad que mediante el protocolo http. Hoy en día son imprescindibles para actualizar páginas web y almacenar datos de empresas de forma rápida.
 ![image](https://user-images.githubusercontent.com/111610135/194598503-f75323d2-75b0-4277-a0f3-7e4de1af4ccb.png)
 
