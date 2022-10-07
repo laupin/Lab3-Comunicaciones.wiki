@@ -29,7 +29,7 @@ Tipos de servidores:
 > > - Servidor web: Los servidores web (también conocidos como servidores HTTP) son un tipo de servidores utilizados para la distribución (entrega) de contenido web en redes internas o en Internet. Si se habla exactamente se refiere a dos cosas principales =>
 Al software del servidor (es decir, al programa en sí) y al equipo en el que el software del servidor web se está ejecutando. Cuando se trata de este último, se habla del host (un host puede alojar múltiples soluciones de software para servidores web). A continuación, nos referiremos explícitamente a alguno de estos significados, ya sea al software de servidor web/software servidor HTTP (o programa) o al host.
 ![image](https://user-images.githubusercontent.com/111610135/194596638-a8a399e0-9fdb-4f51-85be-c6564ed5e897.png)
-Figura 3.
+Figura 1.
 ****
 COMO FUNCIONA: Principalmente, el software de un servidor HTTP es el encargado de proporcionar los datos para la visualización del contenido web. Para ello, el programa se comunica con un cliente web (por lo general, un navegador o un crawler de los motores de búsqueda).
 Para abrir una página web, el usuario solo tiene que escribir el URL correspondiente en la barra de direcciones de su navegador web. El navegador envía una solicitud al servidor web, quien responde, por ejemplo, entregando una página HTML. Él protocolo utilizado para la transmisión es HTTP (o su variante cifrada HTTPS), que se basa, a su vez, en los protocolos de red IP y TCP (y muy rara vez en [UDP]. Un servidor web puede entregar los contenidos simultáneamente a varios ordenadores o navegadores web. La cantidad de solicitudes y la velocidad con la que pueden ser procesadas depende, entre otras cosas, del hardware y la carga (número de solicitudes) del host.
@@ -37,6 +37,30 @@ Para abrir una página web, el usuario solo tiene que escribir el URL correspond
 CARACTERISITICAS: Generalmente hace la Transferencia de contenido web, muchos programas de servidor web ofrecen características adicionales:
  
 ![image](https://user-images.githubusercontent.com/111610135/194596364-45be5098-5955-49cd-b32b-7384e8602200.png)
+
 Figura 2.
 
-> > - FTP:
+Ejemplos de Servidores: Apache HTTP, Internet Information Services, Sun Java System Web Server. Microsoft llS.
+![image](https://user-images.githubusercontent.com/111610135/194598029-2ac0e8c4-4b99-41ba-a1d5-b33d98e52bb8.png)
+
+Figura 3.
+
+> > - FTP: Transmission Control Protocol. Es parecido al servidor web solo que este resuelve peticiones mediante el protocolo FTP O Protocolo de transferencia de archivos) en lugar del HTTP. El servidor FTP sirve para guardar archivos, imágenes e información importante y valiosa.
+Para conectar con uno de ellos es necesario un programa especial, generalmente denominados como “cliente ftp” aunque también se puede acceder a ellos con el navegador. En lugar de escribir la url que comienza por “http” hay que escribir la que comienza por “ftp”.
+
+Este tipo de servidores de archivos son utilizados para subir y descargar datos a mayor velocidad que mediante el protocolo http. Hoy en día son imprescindibles para actualizar páginas web y almacenar datos de empresas de forma rápida.
+![image](https://user-images.githubusercontent.com/111610135/194598503-f75323d2-75b0-4277-a0f3-7e4de1af4ccb.png)
+
+Figura 4. 
+**********
+COMO FUNCIONA: Un ordenador A se conecta directamente a un ordenador B, y podrá ver los archivos que tiene disponible para compartir. Al verlos, simplemente podrá descargarlos directamente en el equipo que se ha conectado al otro. Las conexiones FTP tienen una relación de cliente y servidor. Esto quiere decir que un ordenador tiene que estar configurado como servidor FTP, ese en el que se aloja el contenido, y luego tú te conectas a él como un cliente. En los ordenadores, los datos del protocolo FTP se envían a través de los puertos 20 y 21, que son los que están asignados en todos los equipos para llevar a cabo sus transferencias de archivos.
+
+CARACTERISTICAS:
+- Consta de una estructura de carpetas y subcarpetas en donde se guarda la información.
+- Sirve en cualquier sistema operativo, esto lo convierte en un protocolo multiplataforma.
+- No cuenta con un [sistema de seguridad](https://blog.mdcloud.es/casb-mejores-proveedores/), lo que implica que los archivos guardados en el servidor se encuentran expuestos. Debido a esto, hay quienes recurren [al FTPS o al SFTP]. Estos protocolos funcionan igual que el FTP, la diferencia radica en que toda [la información es encriptada] con la finalidad de protegerla de posibles amenazas externas.
+
+TIPOS DE FTP: 
+- Autenticado: requiere de usuario y clave para acceder al servidor.
+- Embebido: es un protocolo anónimo que permite que el usuario se conecte automáticamente desde internet para realizar alguna descarga.
+- Público: no exige usuario ni contraseña para acceder. En este caso, existen restricciones que limitan las posibles acciones.
