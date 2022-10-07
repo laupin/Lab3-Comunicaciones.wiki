@@ -37,12 +37,22 @@ Para abrir una página web, el usuario solo tiene que escribir el URL correspond
 CARACTERISITICAS: Generalmente hace la Transferencia de contenido web, muchos programas de servidor web ofrecen características adicionales:
  
 ![image](https://user-images.githubusercontent.com/111610135/194596364-45be5098-5955-49cd-b32b-7384e8602200.png)
-
 Figura 2.
 
 Ejemplos de Servidores: Apache HTTP, Internet Information Services, Sun Java System Web Server. Microsoft llS.
 ![image](https://user-images.githubusercontent.com/111610135/194598029-2ac0e8c4-4b99-41ba-a1d5-b33d98e52bb8.png)
 Figura 3.
+
+> > - DNS: Los servidores D.N.S. reciben el nombre de Domain Name System o sistema de nombres de dominio. Funcionan tanto en redes públicas como privadas, LAN y WAN pero siempre traducen nombres de máquinas o computadoras para conectar con los identificadores binarios de cada red, tanto si es dentro de una empresa como si es en todo el mundo. Los servidores DNS no son solamente útiles para redirigir un nombre de dominio a una página web, sino para habilitar el propio funcionamiento de los servidores de[ correo electrónico] a través de los registros MX (Mail Exchange), de modo que se asocia un nombre de dominio a una lista de servidores de intercambio de correo para ese dominio, habilitando así también sistemas de balanceo de carga y prioridad de uso de uno o más servicios de correo.
+
+COMO FUNCIONA: Para el funcionamiento de los DNS es necesaria una base de datos en donde están almacenados y correctamente identificados los nombres de dominio y las direcciones IP, tanto de los servidores de correo como de otros tipos de servidores. Gracias a su utilidad es mucho más fácil navegar por internet. En lugar de escribir números (direcciones IP) puede accederse a ellos escribiendo una url o el nombre de un dominio como google.es
+
+
+
+
+
+
+
 
 > > - FTP: Transmission Control Protocol. Es parecido al servidor web solo que este resuelve peticiones mediante el protocolo FTP O Protocolo de transferencia de archivos) en lugar del HTTP. El servidor FTP sirve para guardar archivos, imágenes e información importante y valiosa.
 Para conectar con uno de ellos es necesario un programa especial, generalmente denominados como “cliente ftp” aunque también se puede acceder a ellos con el navegador. En lugar de escribir la url que comienza por “http” hay que escribir la que comienza por “ftp”.
@@ -64,4 +74,6 @@ TIPOS DE FTP:
 
 Ejemplos de FTP: FileZilla Server, CrushFTP, Cerberus FTP Server, FTP Serv-U.
 ![image](https://user-images.githubusercontent.com/111610135/194601563-f53043f1-2f27-4b7e-9726-2393063f0c40.png)
-Figura 4.
+Figura 5.
+
+> > 
