@@ -6,9 +6,11 @@ Grupo
 Edgar Delgadillo, Laura Pineda, Juan Vargas, Sebastián Pérez.
 
 ******************************************************************************************
-Resumen: Para este informe, se realizó un programa de agricultura proyecto practico en el cual se busca realizar una toma del sensor de humedad en la huerta para capacitarlo para que se activé el riego a través del i2c donde se busca ilustrar en la LCD, 
+Resumen: Para este informe, Se desea diseñar un sistema que 
+nos posibilite monitorear el cuidado de un cultivo, para esto se busca poder regular el abasto de agua que se le da a un cultivo por  medio de la utilización de un potenciómetro,  con el cual se graduara la rapidez de salida  del caudal de agua, este potenciómetro va a estar conectado a un protocolo RS485 el cual  nos ayudará a transmitir los datos del costo  del potenciómetro para conocer la rapidez de caudal de la bomba por medio de una LCD. Por otro lado con la utilización de un sensor de humedad y temperatura vamos a monitorear estas cambiantes del sensor en el 
+sistema, para que al instante de que la temperatura se encuentre bastante alta se active la bomba de agua para regar la planta y una vez que la humedad se encuentre bastante baja, además se active esta misma bomba de agua, se van a recopilar dichos datos por medio de el lector tarjeta MicroSD bus SPI el cual nos ayudará a además de tener dichos datos presentes para el control , lograr tener una bitácora o informe de dichos datos de temperatura y humedad por medio de alguna interfaz de visualización.
 
-Palabras clave - Arduino, Comunicación, Bluetooth, maestro, esclavo, transmisión de datos, Portátil y procesamiento de información.
+Palabras clave - Arduino, Comunicación, Bluetooth, internet de las cosas, ubidots , transmisión de datos, Portátil y procesamiento de información.
 
 **********************************************************
 Objetivo General:
