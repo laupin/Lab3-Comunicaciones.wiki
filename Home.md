@@ -57,7 +57,7 @@ COMO FUNCIONA: Un ordenador A se conecta directamente a un ordenador B, y podrá
 CARACTERISTICAS:
 - Consta de una estructura de carpetas y subcarpetas en donde se guarda la información.
 - Sirve en cualquier sistema operativo, esto lo convierte en un protocolo multiplataforma.
-- No cuenta con un [sistema de seguridad](https://blog.mdcloud.es/casb-mejores-proveedores/), lo que implica que los archivos guardados en el servidor se encuentran expuestos. Debido a esto, hay quienes recurren [al FTPS o al SFTP]. Estos protocolos funcionan igual que el FTP, la diferencia radica en que toda [la información es encriptada] con la finalidad de protegerla de posibles amenazas externas.
+- No cuenta con un [sistema de seguridad], lo que implica que los archivos guardados en el servidor se encuentran expuestos. Debido a esto, hay quienes recurren [al FTPS o al SFTP]. Estos protocolos funcionan igual que el FTP, la diferencia radica en que toda [la información es encriptada] con la finalidad de protegerla de posibles amenazas externas.
 
 TIPOS DE FTP: 
 - Autenticado: requiere de usuario y clave para acceder al servidor.
