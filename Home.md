@@ -6,8 +6,7 @@ Grupo
 Edgar Delgadillo, Laura Pineda, Juan Vargas, Sebastián Pérez.
 
 ******************************************************************************************
-Resumen: Para este informe, Se desea diseñar un sistema que 
-nos posibilite monitorear el cuidado de un cultivo, para esto se busca poder regular el abasto de agua que se le da a un cultivo por  medio de la utilización de un potenciómetro,  con el cual se graduara la rapidez de salida  del caudal de agua, este potenciómetro va a estar conectado a un protocolo RS485 el cual  nos ayudará a transmitir los datos del costo  del potenciómetro para conocer la rapidez de caudal de la bomba por medio de una LCD. Por otro lado con la utilización de un sensor de humedad y temperatura vamos a monitorear estas cambiantes del sensor en el 
+Resumen: Para este informe, Se desea diseñar un sistema que sea posible monitorear el cuidado de un cultivo, para esto se busca poder regular el abasto de agua que se le da a un cultivo por  medio de la utilización de un potenciómetro,  con el cual se graduara la rapidez de salida  del caudal de agua, este potenciómetro va a estar conectado a un protocolo RS485 el cual  nos ayudará a transmitir los datos del costo  del potenciómetro para conocer la rapidez de caudal de la bomba por medio de una LCD. Por otro lado con la utilización de un sensor de humedad y temperatura vamos a monitorear estas cambiantes del sensor en el 
 sistema, para que al instante de que la temperatura se encuentre bastante alta se active la bomba de agua para regar la planta y una vez que la humedad se encuentre bastante baja, además se active esta misma bomba de agua, se van a recopilar dichos datos por medio de el lector tarjeta MicroSD bus SPI el cual nos ayudará a además de tener dichos datos presentes para el control , lograr tener una bitácora o informe de dichos datos de temperatura y humedad por medio de alguna interfaz de visualización.
 
 Palabras clave - Arduino, Comunicación, Bluetooth, internet de las cosas, ubidots , transmisión de datos, Portátil y procesamiento de información.
@@ -48,7 +47,7 @@ Figura 3.
 **********
 > > ## IOT: El Internet de las cosas (IoT) es el proceso que permite conectar elementos físicos cotidianos al Internet: desde objetos domésticos comunes, como las bombillas de luz, hasta recursos para la atención de la salud, como los dispositivos médicos; también abarca prendas y accesorios personales inteligentes e incluso los sistemas de las ciudades inteligentes.
 ![image](https://user-images.githubusercontent.com/111610135/194643584-d63749bf-b282-4e15-9a86-20bb81289a5a.png)
-Figura 6.
+Figura 4.
 
 La Internet de las cosas (IoT) describe la red de objetos físicos ("cosas") que llevan incorporados sensores, software y otras tecnologías con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas a través de Internet. Estos dispositivos van desde objetos domésticos comunes hasta herramientas industriales sofisticadas.
 ****************
@@ -66,31 +65,36 @@ El verdadero IoT es donde se despliegan diferentes aplicaciones por razones espe
 La expectativa es que el IoT proporcionará más valor que lo que se puede derivar de islas de información. Para que trabaje en centros de datos, las plataformas de los proveedores competidores deben ser capaces de comunicarse entre sí. Esto requiere que la interfaz de programación de aplicaciones estándar de todos los vendedores y equipos se puedan conectar, tanto para los sistemas como para varios dispositivos.
 
 Un ejemplo de ello es el protocolo Message Queuing Telemetry Transport (MQTT) de IBM, el cual es un estándar abierto que ayudaría a varios proveedores a participar en esta industria del Internet de las Cosas.
-
+******************
 CARACTERISTICAS: 
 -Conectividad: Los dispositivos deben conectarse a la red para poder interrelacionarse con los usuarios y otros dispositivos o sistemas. Para ellos utilizan principalmente conexiones Wi-Fi (aunque también es posible que utilicen otros tipos de acceso como Ethernet o Bluetooth).
 -Sensibilidad: A través de los sensores los dispositivos pueden detectar movimiento, temperaturas y otros parámetros.
 -Interacción: IoT utiliza una interfaz y sistemas de comunicación que permiten establecer la relación necesaria entre las personas, los dispositivos y el mundo físico.
 -Seguridad: Los equipos o dispositivos están conectados a la red transmitiendo y recibiendo datos, por lo que deben de disponer de medios de seguridad que protejan y garanticen la integridad y privacidad de los mismos.
-
-### MQT:
+*******
+> > ### MQT:
 MQTT se ejecuta sobre TCP/IP utilizando una topología PUSH/SUBSCRIBE. En la arquitectura MQTT, hay dos tipos de sistemas: clientes y corredores. Un intermediario es el servidor con el que se comunican los clientes. El corredor recibe comunicaciones de los clientes y las envía a otros clientes. Los clientes no se comunican directamente entre sí, sino que se conectan con el corredor. Cada cliente puede ser un editor, un suscriptor o ambos.
 MQTT es un protocolo basado en eventos. No hay transmisión de datos periódica o continua. Esto mantiene la transmisión al mínimo. Un cliente solo publica cuando hay información para enviar, y un corredor solo envía información a los suscriptores cuando llegan nuevos datos.
 ![image](https://user-images.githubusercontent.com/111610135/194650694-8ea92a7f-2e5e-4180-a8a9-b21239d0b085.png)
-
+Figura 5.
 
 **************
 # DESARROLLO DE LA PRACTICA
 ## MATERIALES:
--Bomba de agua
-● Arduino
-● RS485
-● Lector MicroSD (SPI)
-● LCD
-● Potenciómetro
-● DHT11 sensor de humedad y temperatura
-● Sensor Sharp
-● Jumpers
-● Resistencias
+- Bomba de agua
+- Arduino
+- MQT
+- Lector MicroSD (SPI)
+- LCD
+- Potenciómetro
+- DHT11 sensor de humedad y temperatura
+- Sensor Sharp
+- Jumpers
+- Resistencias
+- Unidots
+- Modulo ESP8266
+- Potenciómetro
+****************
+Esquema: 
+![image](https://user-images.githubusercontent.com/111610135/194728116-9388e0ac-7e77-4c01-8f4e-203ba4e520cb.png)
 
--
