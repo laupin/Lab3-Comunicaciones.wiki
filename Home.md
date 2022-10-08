@@ -46,7 +46,7 @@ Ejemplos de Servidores: Apache HTTP, Internet Information Services, Sun Java Sys
 Figura 3.
 
 **********
-> > IOT: El Internet de las cosas (IoT) es el proceso que permite conectar elementos físicos cotidianos al Internet: desde objetos domésticos comunes, como las bombillas de luz, hasta recursos para la atención de la salud, como los dispositivos médicos; también abarca prendas y accesorios personales inteligentes e incluso los sistemas de las ciudades inteligentes.
+> > ## IOT: El Internet de las cosas (IoT) es el proceso que permite conectar elementos físicos cotidianos al Internet: desde objetos domésticos comunes, como las bombillas de luz, hasta recursos para la atención de la salud, como los dispositivos médicos; también abarca prendas y accesorios personales inteligentes e incluso los sistemas de las ciudades inteligentes.
 ![image](https://user-images.githubusercontent.com/111610135/194643584-d63749bf-b282-4e15-9a86-20bb81289a5a.png)
 Figura 6.
 
@@ -55,20 +55,42 @@ La Internet de las cosas (IoT) describe la red de objetos físicos ("cosas") que
 COMO FUNCIONA: 
 Si bien la idea de IoT existe desde hace mucho tiempo, una colección de avances recientes en una serie de tecnologías diferentes la ha hecho práctica.
 
-Accede a la tecnología de sensores de bajo costo y potencia. Los sensores asequibles y fiables están haciendo posible la tecnología IoT para más fabricantes.
-Conectividad. Una gran cantidad de protocolos de red para Internet ha facilitado la conexión de sensores a la nube y a otras cosas para lograr una transferencia de datos eficiente
-Plataformas de informática en la nube. El aumento en la disponibilidad de plataformas en la nube permite a las empresas y a los consumidores acceder a la infraestructura que necesitan para escalar sin tener que administrarlo todo.
-Aprendizaje automático y analítica. Con los avances en aprendizaje automático y analítica, junto con el acceso a cantidades grandes y variadas de datos almacenados en la nube, las empresas pueden recopilar información de forma más rápida y fácil. Por un lado, el surgimiento de estas tecnologías aliadas sigue traspasando los límites de IoT; por otro, los datos producidos por IoT también alimentan estas tecnologías.
-Inteligencia artificial (IA) conversacional. Los avances en las redes neuronales han llevado el procesamiento del lenguaje natural (PLN) a los dispositivos IoT (como los asistentes personales digitales Alexa, Cortana y Siri) y los han hecho atractivos, asequibles y viables para uso doméstico.
+Los dispositivos necesitan combinar tres factores fundamentales para funcionar como IoT. El primer factor es el dispositivo o equipo en sí mismo, como puede ser un electrodoméstico, un reloj o una televisión. Estos dispositivos deben disponer de la tecnología necesaria para poder realizar funciones de formas inteligente como sensores, antenas, etc.
 
+La conectividad es otro aspecto fundamental de IoT, haciendo uso de tecnologías como Wi-Fi, Bluetooth o datos móviles (3G, 4G y la nueva tecnología que viene, 5G). Cada dispositivo dispondrá de su propia IP específica, mediante la cual puede recibir instrucciones y enviar y recibir datos.
 
-### # MQT:
+Es necesario disponer de un sistema de control eficiente para capturar la información y gestionar la comunicación con y entre los distintos dispositivos.
+
+El verdadero IoT es donde se despliegan diferentes aplicaciones por razones específicas, y los datos recogidos de las máquinas y objetos que se están supervisando se ponen a disposición de aplicaciones de terceros. De ahí que sea universal su funcionamiento en muchos equipos.
+
+La expectativa es que el IoT proporcionará más valor que lo que se puede derivar de islas de información. Para que trabaje en centros de datos, las plataformas de los proveedores competidores deben ser capaces de comunicarse entre sí. Esto requiere que la interfaz de programación de aplicaciones estándar de todos los vendedores y equipos se puedan conectar, tanto para los sistemas como para varios dispositivos.
+
+Un ejemplo de ello es el protocolo Message Queuing Telemetry Transport (MQTT) de IBM, el cual es un estándar abierto que ayudaría a varios proveedores a participar en esta industria del Internet de las Cosas.
+
+CARACTERISTICAS: 
+-Conectividad: Los dispositivos deben conectarse a la red para poder interrelacionarse con los usuarios y otros dispositivos o sistemas. Para ellos utilizan principalmente conexiones Wi-Fi (aunque también es posible que utilicen otros tipos de acceso como Ethernet o Bluetooth).
+-Sensibilidad: A través de los sensores los dispositivos pueden detectar movimiento, temperaturas y otros parámetros.
+-Interacción: IoT utiliza una interfaz y sistemas de comunicación que permiten establecer la relación necesaria entre las personas, los dispositivos y el mundo físico.
+-Seguridad: Los equipos o dispositivos están conectados a la red transmitiendo y recibiendo datos, por lo que deben de disponer de medios de seguridad que protejan y garanticen la integridad y privacidad de los mismos.
+
+### MQT:
 MQTT se ejecuta sobre TCP/IP utilizando una topología PUSH/SUBSCRIBE. En la arquitectura MQTT, hay dos tipos de sistemas: clientes y corredores. Un intermediario es el servidor con el que se comunican los clientes. El corredor recibe comunicaciones de los clientes y las envía a otros clientes. Los clientes no se comunican directamente entre sí, sino que se conectan con el corredor. Cada cliente puede ser un editor, un suscriptor o ambos.
 MQTT es un protocolo basado en eventos. No hay transmisión de datos periódica o continua. Esto mantiene la transmisión al mínimo. Un cliente solo publica cuando hay información para enviar, y un corredor solo envía información a los suscriptores cuando llegan nuevos datos.
 ![image](https://user-images.githubusercontent.com/111610135/194650694-8ea92a7f-2e5e-4180-a8a9-b21239d0b085.png)
 
 
 **************
-DESARROLLO DE LA PRACTICA
--MATERIALES
+# DESARROLLO DE LA PRACTICA
+## MATERIALES:
+-Bomba de agua
+● Arduino
+● RS485
+● Lector MicroSD (SPI)
+● LCD
+● Potenciómetro
+● DHT11 sensor de humedad y temperatura
+● Sensor Sharp
+● Jumpers
+● Resistencias
+
 -
