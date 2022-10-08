@@ -68,10 +68,10 @@ La expectativa es que el IoT proporcionará más valor que lo que se puede deriv
 Un ejemplo de ello es el protocolo Message Queuing Telemetry Transport (MQTT) de IBM, el cual es un estándar abierto que ayudaría a varios proveedores a participar en esta industria del Internet de las Cosas.
 ******************
 CARACTERISTICAS: 
--Conectividad: Los dispositivos deben conectarse a la red para poder interrelacionarse con los usuarios y otros dispositivos o sistemas. Para ellos utilizan principalmente conexiones Wi-Fi (aunque también es posible que utilicen otros tipos de acceso como Ethernet o Bluetooth).
--Sensibilidad: A través de los sensores los dispositivos pueden detectar movimiento, temperaturas y otros parámetros.
+* Conectividad: Los dispositivos deben conectarse a la red para poder interrelacionarse con los usuarios y otros dispositivos o sistemas. Para ellos utilizan principalmente conexiones Wi-Fi (aunque también es posible que utilicen otros tipos de acceso como Ethernet o Bluetooth).
+* Sensibilidad: A través de los sensores los dispositivos pueden detectar movimiento, temperaturas y otros parámetros.
 -Interacción: IoT utiliza una interfaz y sistemas de comunicación que permiten establecer la relación necesaria entre las personas, los dispositivos y el mundo físico.
--Seguridad: Los equipos o dispositivos están conectados a la red transmitiendo y recibiendo datos, por lo que deben de disponer de medios de seguridad que protejan y garanticen la integridad y privacidad de los mismos.
+* Seguridad: Los equipos o dispositivos están conectados a la red transmitiendo y recibiendo datos, por lo que deben de disponer de medios de seguridad que protejan y garanticen la integridad y privacidad de los mismos.
 *******
 > > ### MQT:
 MQTT se ejecuta sobre TCP/IP utilizando una topología PUSH/SUBSCRIBE. En la arquitectura MQTT, hay dos tipos de sistemas: clientes y corredores. Un intermediario es el servidor con el que se comunican los clientes. El corredor recibe comunicaciones de los clientes y las envía a otros clientes. Los clientes no se comunican directamente entre sí, sino que se conectan con el corredor. Cada cliente puede ser un editor, un suscriptor o ambos.
