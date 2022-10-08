@@ -45,7 +45,8 @@ Ejemplos de Servidores: Apache HTTP, Internet Information Services, Sun Java Sys
 Figura 3.
 
 **********
-> > ## IOT: El Internet de las cosas (IoT) es el proceso que permite conectar elementos físicos cotidianos al Internet: desde objetos domésticos comunes, como las bombillas de luz, hasta recursos para la atención de la salud, como los dispositivos médicos; también abarca prendas y accesorios personales inteligentes e incluso los sistemas de las ciudades inteligentes.
+> > ## IOT:
+El Internet de las cosas (IoT) es el proceso que permite conectar elementos físicos cotidianos al Internet: desde objetos domésticos comunes, como las bombillas de luz, hasta recursos para la atención de la salud, como los dispositivos médicos; también abarca prendas y accesorios personales inteligentes e incluso los sistemas de las ciudades inteligentes.
 ![image](https://user-images.githubusercontent.com/111610135/194643584-d63749bf-b282-4e15-9a86-20bb81289a5a.png)
 Figura 4.
 
