@@ -117,6 +117,8 @@ Figura 8.
 
 Figura 9.
  
+## CONLCUSIONES:
 
+* Se logra determinar la interferencia de datos con el modulo de wifi con 
 
 
