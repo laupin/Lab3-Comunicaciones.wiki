@@ -84,7 +84,7 @@ Figura 5.
 ## MATERIALES:
 - Bomba de agua
 - Arduino
-- MQT
+- MQTT
 - Lector MicroSD (SPI)
 - LCD
 - Potenciómetro
@@ -98,4 +98,12 @@ Figura 5.
 ****************
 Esquema: 
 ![image](https://user-images.githubusercontent.com/111610135/194728116-9388e0ac-7e77-4c01-8f4e-203ba4e520cb.png)
+
+## DESCRIPCION:
+
+Para el desarrollo de la practica se inicia añadiendo las librerías para Arduino del modulo ESP32, teniendo esto se programa en Arduino para la comunicación y transferencia de datos con Ubidots, ya que se describe el token y pin de variables de la plataforma, logrando el intercambio de los datos propuestos por cada sensor: en el caso de del Sharp la identificación de movimiento en el huerto, se puede determinar como amenaza del cultivo y en el caso del Higrómetro reconoce la humedad de la tierra. Se configura un botón en Ubidots, al oprimirlo se enviara una alerta o notificación al correo. Esta alarma se configura mediante NodeRed por medio de bloques donde se programa que reciba una señal de entrada, en este caso el botón y reenvié el aviso al correo. 
+
+
+
+
 
