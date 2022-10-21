@@ -109,6 +109,7 @@ Para el desarrollo de la practica se inicia añadiendo las librerías para Ardui
 Figura 7.
 
 * Variables de Ubidots = Comportamiento de los sensores.
+![image](https://user-images.githubusercontent.com/111610135/197270525-f76be5cb-9eb4-4ad1-8def-c498c99ffc37.png)
 
 Figura 8.
 
