@@ -92,7 +92,7 @@ Figura 5.
 - Sensor Sharp
 - Jumpers
 - Resistencias
-- Unidots
+- Ubidots
 - Modulo ESP8266
 - Potenciómetro
 ****************
@@ -116,7 +116,7 @@ Como se puede observar en la Fig [7] se implemento el sensor de humedad para el 
 Figura 8.
 
 El comportamiento reflejado es del sensor Sharp el cual se interactuó variando la distancia, de allí se programo en Ubidots que cada vez que la distancia fuera mayor a 2000 enviara una notificación al correo, informando que habría posibilidades de que haya presencia de un animal frente al fruto del cultivo. 
-* Alerta para el correo = NodeRed
+* Alerta para el correo = Ubidots
 
 Figura 9.
  
