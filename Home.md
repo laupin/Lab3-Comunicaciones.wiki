@@ -106,13 +106,16 @@ Figura 6.
 Para el desarrollo de la practica se inicia añadiendo las librerías para Arduino del modulo ESP32, teniendo esto se programa en Arduino para la comunicación y transferencia de datos con Ubidots, ya que se describe el token y pin de variables de la plataforma, logrando el intercambio de los datos propuestos por cada sensor: en el caso de del Sharp la identificación de movimiento en el huerto, se puede determinar como amenaza del cultivo y en el caso del Higrómetro reconoce la humedad de la tierra. Se configura un botón en Ubidots, al oprimirlo se enviara una alerta o notificación al correo. Esta alarma se configura mediante NodeRed por medio de bloques donde se programa que reciba una señal de entrada, en este caso el botón y reenvié el aviso al correo. 
 * Implementación del Circuito
 
+
 Figura 7.
 
+Como se puede observar en la Fig [7] se implemento el sensor de humedad para el intercambio de datos al Ubidots en el cual se logra reflejar el comportamiento del sensor de humedad, como el del Sharp identificando una distancia, para el sensor de temperatura se dejo un potenciómetro ya que en el momento no nos había llegado. 
 * Variables de Ubidots = Comportamiento de los sensores.
 ![image](https://user-images.githubusercontent.com/111610135/197270525-f76be5cb-9eb4-4ad1-8def-c498c99ffc37.png)
 
 Figura 8.
 
+El comportamiento reflejado es del sensor Sharp el cual se interactuó variando la distancia, de allí se programo en Ubidots que cada vez que la distancia fuera mayor a 2000 enviara una notificación al correo, informando que habría posibilidades de que haya presencia de un animal frente al fruto del cultivo. 
 * Alerta para el correo = NodeRed
 
 Figura 9.
