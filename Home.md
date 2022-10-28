@@ -117,7 +117,8 @@ Figura 8.
 
 El comportamiento reflejado es del sensor Sharp el cual se interactuó variando la distancia, de allí se programo en Ubidots que cada vez que la distancia fuera mayor a 2000 enviara una notificación al correo, informando que habría posibilidades de que haya presencia de un animal frente al fruto del cultivo. 
 
- 
+
+Por ultimo, se deja el código usado en el panel de Code el cual se logró transferir y controlar el envió de datos de informacion. 
 ## CONLCUSIONES:
 
 * Se logra determinar la interferencia de datos con el módulo de wifi mediante Ubidots se alcanza a reflejar los datos como la distancia,  con el sensor sharp y se actualiza cada vez que lo requiera.
