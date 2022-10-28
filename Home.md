@@ -116,12 +116,12 @@ Como se puede observar en la Fig [7] se implemento el sensor de humedad para el 
 Figura 8.
 
 El comportamiento reflejado es del sensor Sharp el cual se interactuó variando la distancia, de allí se programo en Ubidots que cada vez que la distancia fuera mayor a 2000 enviara una notificación al correo, informando que habría posibilidades de que haya presencia de un animal frente al fruto del cultivo. 
-* Alerta para el correo = Ubidots
 
-Figura 9.
  
 ## CONLCUSIONES:
 
-* Se logra determinar la interferencia de datos con el modulo de wifi con 
+* Se logra determinar la interferencia de datos con el módulo de wifi mediante Ubidots se alcanza a reflejar los datos como la distancia,  con el sensor sharp y se actualiza cada vez que lo requiera.
+* Se utilizó el aplicativo de Ubidots para enviar una notificación o alerta de los dispositivos vinculados al programa cuando se cumplía un límite programado con antelación, recibimos esta alerta al correo electrónico, aunque también podríamos haber enviado está alerta por llamado, mensaje o algunas otras posibilidades que nos brinda la ubidots para este tipo de notificaciones.
+*
 
 
