@@ -122,6 +122,6 @@ El comportamiento reflejado es del sensor Sharp el cual se interactuó variando 
 
 * Se logra determinar la interferencia de datos con el módulo de wifi mediante Ubidots se alcanza a reflejar los datos como la distancia,  con el sensor sharp y se actualiza cada vez que lo requiera.
 * Se utilizó el aplicativo de Ubidots para enviar una notificación o alerta de los dispositivos vinculados al programa cuando se cumplía un límite programado con antelación, recibimos esta alerta al correo electrónico, aunque también podríamos haber enviado está alerta por llamado, mensaje o algunas otras posibilidades que nos brinda la ubidots para este tipo de notificaciones.
-*
+* Es importante recalcar que los corredores del MQTT son de gran ayuda para la información que se busca transferir ya que intermedian para la comunicación entre los clientes.
 
 
