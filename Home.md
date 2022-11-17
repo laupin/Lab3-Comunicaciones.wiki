@@ -120,7 +120,7 @@ El comportamiento reflejado es del sensor Sharp el cual se interactuó variando 
 
 
 Por ultimo, se deja el código usado en el panel de Code el cual se logró transferir y controlar el envió de datos de informacion. 
-## CONLCUSIONES:
+## CONCLUSIONES:
 
 * Se logra determinar la interferencia de datos con el módulo de wifi mediante Ubidots se alcanza a reflejar los datos como la distancia,  con el sensor sharp y se actualiza cada vez que lo requiera.
 * Se utilizó el aplicativo de Ubidots para enviar una notificación o alerta de los dispositivos vinculados al programa cuando se cumplía un límite programado con antelación, recibimos esta alerta al correo electrónico, aunque también podríamos haber enviado está alerta por llamado, mensaje o algunas otras posibilidades que nos brinda la ubidots para este tipo de notificaciones.
